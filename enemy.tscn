@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://86wno65us61o"]
+
+[ext_resource type="Script" uid="uid://cla874mk5a2ev" path="res://enemy.gd" id="1_7k104"]
+[ext_resource type="Texture2D" uid="uid://d26arry6a5bey" path="res://PixelSpaceRage/256px/Enemy01_Red_Frame_1_png_processed.png" id="2_4gyqm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7xaro"]
+size = Vector2(67, 45.5)
+
+[node name="enemy" type="Area2D" groups=["projectile"]]
+script = ExtResource("1_7k104")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 1)
+shape = SubResource("RectangleShape2D_7xaro")
+
+[node name="Enemy01RedFrame1PngProcessed" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(-0.99999994, 1)
+rotation = 1.5707964
+scale = Vector2(1.436, 1.5)
+texture = ExtResource("2_4gyqm")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

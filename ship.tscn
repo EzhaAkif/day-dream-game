@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://biljcwoxo3tu3"]
+
+[ext_resource type="Script" uid="uid://bdox6lg7pi7ct" path="res://ship.gd" id="1_l3rv8"]
+[ext_resource type="Texture2D" uid="uid://bod8ty0v63i0e" path="res://PixelSpaceRage/256px/Enemy02_Teal_Frame_1_png_processed.png" id="2_4cq66"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4icm7"]
+size = Vector2(22, 54)
+
+[node name="ship" type="CharacterBody2D"]
+script = ExtResource("1_l3rv8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, -27)
+shape = SubResource("RectangleShape2D_4icm7")
+
+[node name="Enemy02TealFrame1PngProcessed" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(2.000001, -35.000004)
+rotation = 3.1415927
+scale = Vector2(2.0104458, 1.6302342)
+texture = ExtResource("2_4cq66")

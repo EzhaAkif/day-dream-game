@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://b53kufu2tvmsp"]
+
+[ext_resource type="Script" uid="uid://btuq36loim3p2" path="res://score.gd" id="1_t1x8i"]
+
+[node name="Score" type="CanvasLayer"]
+script = ExtResource("1_t1x8i")
+
+[node name="Base" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Base"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "0"
